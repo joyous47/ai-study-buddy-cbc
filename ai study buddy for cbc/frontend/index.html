@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>AI Study Buddy — Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI Study Buddy — Flashcards</h1>
+      <div class="controls">
+        <input id="newTitle" placeholder="Title" />
+        <input id="newFront" placeholder="Front text (question)" />
+        <input id="newBack" placeholder="Back text (answer)" />
+        <button id="addBtn">Add</button>
+      </div>
+    </header>
+
+    <section>
+      <div class="grid" id="cardsGrid"></div>
+    </section>
+
+    <section class="ai-panel">
+      <h3>Ask the AI Tutor</h3>
+      <div class="ai-input">
+        <input id="questionInput" type="text" placeholder="Ask a question..." />
+        <button id="askBtn">Ask AI</button>
+      </div>
+      <div id="aiResult" class="ai-res"></div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+:root {
+  --accent: #2563eb;
+  --muted: #6b7280;
+  --bg: #f8fafc;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  margin: 0;
+  padding: 20px;
+  color: #111;
+}
+
+/* Container */
+.container { max-width: 900px; margin: auto; }
+
+/* Controls */
+.controls { display: flex; gap: 8px; margin-bottom: 20px; }
+.controls input { padding: 8px; border: 1px solid #ddd; border-radius: 6px; }
+.controls button { background: var(--accent); color: white; border: none; padding: 8px 12px; border-radius: 6px; }
+
+/* Flashcards grid */
+.grid { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* Card Flip */
+.card-wrap { perspective: 1000px; }
+.card { width: 240px; height: 160px; transform-style: preserve-3d; transition: transform .6s; position: relative; cursor: pointer; }
+.card.flip { transform: rotateY(180deg); }
+.face { position: absolute; inset: 0; backface-visibility: hidden; border-radius: 10px; padding: 15px; background: white; box-shadow: 0 6px 12px rgba(0,0,0,0.1); }
+.face.back { transform: rotateY(180deg); background: #111; color: white; }
+
+/* AI Panel */
+.ai-panel { margin-top: 20px; background: white; padding: 14px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.ai-input { display: flex; gap: 10px; }
+.ai-input input { flex: 1; padding: 8px; border: 1px solid #ddd; border-radius: 6px; }
+.ai-input button { background: var(--accent); color: white; border: none; padding: 8px 12px; border-radius: 6px; }
+
+/* Auth pages */
+.auth-container { max-width: 320px; margin: 80px auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.1); display: flex; flex-direction: column; gap: 12px; }
+.auth-container h2 { text-align: center; }
+.auth-container input { padding: 10px; border: 1px solid #ddd; border-radius: 6px; }
+.auth-container button { background: var(--accent); color: white; border: none; padding: 10px; border-radius: 6px; }
